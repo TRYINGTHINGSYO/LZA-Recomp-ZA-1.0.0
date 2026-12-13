@@ -1,5 +1,9 @@
 # Experimental Z-A 1.0.0 development fork
 
+Derived from [MrWifi1143/LZA-Recomp](https://github.com/MrWifi1143/LZA-Recomp). This branch documents compatibility work for 1.0.0. The upstream download links below refer to the separate 2.0.2 port. Supply your own game files.
+
+[Status](docs/ZA-1.0.0-STATUS.md) · [Renderer findings](docs/ZA-1.0.0-RENDERER-FINDINGS.md) · [Contributing](CONTRIBUTING.md) · [Notices](THIRD-PARTY-NOTICES.md)
+
 **Experimental 1.0.0 gameplay at 120 FPS observed locally.** A verified native
 frame-mode hook plus the existing dynamic shader control-flow path allowed the
 copied save to run with live Xbox controller input at 120 FPS. This is a limited
@@ -8,8 +12,9 @@ still caused device loss; keep the original installation and save.
 See [development status](docs/ZA-1.0.0-STATUS.md) and
 [renderer findings](docs/ZA-1.0.0-RENDERER-FINDINGS.md) for conditions and limits.
 
-The original upstream README follows; its gameplay and performance claims refer
-to the upstream 2.0.2 port, not this experimental 1.0.0 effort.
+## Original upstream guide for 2.0.2
+
+The following setup instructions and performance claims apply to the upstream port.
 
 # PL:Z-A Recomp (LZ&A Recomp, branch `LegendsZA`)
 
